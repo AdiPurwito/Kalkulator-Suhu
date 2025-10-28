@@ -10,10 +10,13 @@ public class Main {
         System.out.print("Masukkan suhu dalam Celsius: ");
 
         double Celsius = scanner.nextDouble();
-
         KalkulatorSuhu kalkulator = new KalkulatorSuhu(Celsius);
-        double suhuFahrenheit = kalkulator.konversiKeFahrenheit();
 
+        double suhuFahrenheit = kalkulator.konversiKeFahrenheit();
         System.out.println("Hasil konversi ke Fahrenheit: " + suhuFahrenheit);
+
+        double suhuKelvin = kalkulator.konversiKeKelvin();
+        System.out.println("Hasil konversi ke Kelvin   : " + suhuKelvin);
     }
 }
+
